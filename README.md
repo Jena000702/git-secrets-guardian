@@ -1,3 +1,6 @@
+![Python Version](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)
+![Sec Ops](https://img.shields.io/badge/DevSecOps-SAST_Scanner-red?style=for-the-badge&logo=githubactions)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 # 🛡️ Automated Git Secrets Guardian (DevSecOps Focused)
 
 An enterprise-ready, high-performance static application security testing (SAST) command-line interface utility built to recursively intercept exposed authentication credentials, API tokens, and cryptographic keys before they compromise production environments.
